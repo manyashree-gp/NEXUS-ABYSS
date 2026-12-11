@@ -1,0 +1,18 @@
+# Core FastAPI Web Server
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.10.0
+pydantic-settings>=2.6.0
+
+# Database & Spatial PostGIS
+SQLAlchemy>=2.0.36
+GeoAlchemy2>=0.15.2
+psycopg2-binary>=2.9.10
+
+# Networking & Ingestion Resilience
+httpx>=0.28.0
+tenacity>=9.0.0
+python-dotenv>=1.0.1
+
+# Geospatial calculations
+shapely>=2.0.6

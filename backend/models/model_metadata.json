@@ -1,0 +1,53 @@
+{
+  "model_name": "NEXUS ABYSS Subsea Seismic Isolation Forest",
+  "version": "1.0.0",
+  "trained_at": "2026-11-18T04:58:45.349954+00:00",
+  "dataset": {
+    "total_records": 16209,
+    "train_records": 12156,
+    "test_records": 4053,
+    "train_date_range": [
+      "2025-11-16 00:00:13 UTC",
+      "2026-08-16 17:26:14 UTC"
+    ],
+    "test_date_range": [
+      "2026-08-16 19:06:04 UTC",
+      "2026-11-16 15:23:51 UTC"
+    ],
+    "features": [
+      "magnitude",
+      "depth_km",
+      "distance_km",
+      "tsunami"
+    ]
+  },
+  "hyperparameters": {
+    "n_estimators": 250,
+    "max_samples": 512,
+    "contamination": 0.02,
+    "random_state": 42
+  },
+  "preprocessing": {
+    "depth_km_transform": "log1p",
+    "distance_km_transform": "log1p",
+    "scaler": "RobustScaler (fitted on train)",
+    "scaler_center": [
+      4.4,
+      3.489040347784853,
+      4.327938704835138
+    ],
+    "scaler_scale": [
+      0.40000000000000036,
+      2.0354331716187044,
+      1.9912369169349668
+    ]
+  },
+  "results": {
+    "train_anomalies": 244,
+    "train_anomaly_rate": 0.0201,
+    "test_anomalies": 87,
+    "test_anomaly_rate": 0.0215,
+    "score_min": -0.1925481716986599,
+    "score_max": 0.22104662076362253
+  }
+}
